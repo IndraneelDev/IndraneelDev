@@ -23,7 +23,7 @@ I like building things that look good, work well, and sometimes blink: interface
 
 ## Design
 
-I design logos, brand identities, and merch. Recent work: the Pixan brand (arc-with-dots mark, terracotta and ink palette) and merch for Krhythm, the KIIT School of Computer Science music society.
+I design landing pages, UI/UX, logos, brand identities, and merch.
 
 ## Off the keyboard
 
