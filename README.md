@@ -1,29 +1,35 @@
-## Good day, I'm Indraneel.
+# Hi, I'm Indraneel
 
-Aspiring Software Dev.
-I like problem solving.
-I try to grow to be the best version of myself.
+**Frontend developer, graphic designer, and embedded tinkerer.** B.Tech CS @ KIIT (batch of 2029), based in Bhubaneswar / Kolkata.
 
-I use this GitHub account as a means to track my progress.
+I like building things that look good, work well, and sometimes blink: interfaces, brands, and hardware.
 
-My Stack:
-- **Languages:** Java (Core + OOP), Python (Basics), HTML/CSS, C
-- **Tools:** Git, GitHub, IntelliJ Idea, VS Code, Linux CLI
-- **Currently Learning:** DSA, Web Dev
-- **Strengths:** Fast learner, Disciplined workflow, Hands-on
-- **Weaknesses:** IFallTooFastAahahahahaha (recruiters, ignore this)
 
-## What I'm Working On:
-- Sharpening DSA skills
-- Building C-based projects
-- Building GUIs with GTK
-- Preparing for software internships for the second/third year of college
+## What I'm working on
 
-## Projects:
+- **Pocket Badge:** a tiny acrylic badge on an ESP32-C3 with a 1.3" OLED, scripted cartridges, a BLE macro pad, and laptop companion modes.
 
-## Connect:
-- **LinkedIn:** [linkedin.com](www.linkedin.com/in/indraneel-aarool-dev-7551512a9)
-- **E-mail:** indraneel14dev@gmail.com
-- **Portfolio:**
+- **Desktop DAC:** an audio decoder build from spare microcontrollers and audio hardware.
 
-_Fail miserably. Break into tears at 4 in the morning. Learn. Repeat._
+## Projects
+
+| Project | What it is | Stack |
+| - | - | - |
+| **Pixan / CampusOS** | Multi-tenant college ERP: academics, accounting, HR/payroll, inventory and more | TypeScript, Next.js, React, Flutter, PostgreSQL, Drizzle, Zod, OpenAPI |
+| **Cyberdeck Lite** | ESP32-C3 handheld with OLED and DFPlayer Mini audio | ESP-IDF, C |
+| **Pocket Badge** | Wearable acrylic badge with scripted cartridges and BLE macro pad | ESP32-C3, KiCad |
+| **Audio designs** | Guitar pedalboard, 80W TDA2050A amp, 5.1 Class D amp with ADAU1701 DSP | KiCad |
+
+
+## Design
+
+I design logos, brand identities, and merch. Recent work: the Pixan brand (arc-with-dots mark, terracotta and ink palette) and merch for Krhythm, the KIIT School of Computer Science music society.
+
+## Off the keyboard
+
+I play guitar, listen to far too much music, and do a bit of sound engineering.
+
+## Get in touch
+
+- Email: [indraneel14dev@gmail.com](mailto:indraneel14dev@gmail.com)
+
